@@ -1,0 +1,21 @@
+{
+  "name": "voice-shell",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node --env-file=.env server.mjs",
+    "dev": "node --env-file=.env --watch server.mjs",
+    "demo:video": "node scripts/render-demo.mjs"
+  },
+  "keywords": ["elevenlabs", "voice", "shell", "terminal", "stt", "tts"],
+  "author": "",
+  "license": "MIT",
+  "description": "Voice-controlled terminal — speak naturally, execute shell commands",
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.43.0",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "ws": "^8.18.0"
+  }
+}
